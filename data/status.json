@@ -2,9 +2,9 @@
   "ok": true,
   "location": "Justengarten 4A, 35638 Leun",
   "radius_km": 16.0,
-  "last_fetch": "2026-11-30T12:09:32",
+  "last_fetch": "2026-12-01T02:59:42",
   "station_count": 40,
-  "history_points": 260,
+  "history_points": 258,
   "hvo_strategy": "Tankerkönig für Standardkraftstoffe, Sonderquelle für bekannte HVO-Stationen",
   "hvo_notes": [
     {
