@@ -162,6 +162,11 @@
         "samples": 6
       },
       {
+        "slot": "19:00",
+        "avg_price": 2.099,
+        "samples": 1
+      },
+      {
         "slot": "19:30",
         "avg_price": 2.092,
         "samples": 2
@@ -361,6 +366,11 @@
         "samples": 6
       },
       {
+        "slot": "19:00",
+        "avg_price": 1.835,
+        "samples": 1
+      },
+      {
         "slot": "19:30",
         "avg_price": 1.88,
         "samples": 2
@@ -558,6 +568,11 @@
         "slot": "18:30",
         "avg_price": 1.799,
         "samples": 6
+      },
+      {
+        "slot": "19:00",
+        "avg_price": 1.781,
+        "samples": 1
       },
       {
         "slot": "19:30",
