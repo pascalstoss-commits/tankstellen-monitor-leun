@@ -9,7 +9,7 @@
       "e5": 1.839,
       "e10": 1.779,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": -0.07,
@@ -24,14 +24,14 @@
     "brand": "Shell",
     "distance_km": 7.8,
     "current": {
-      "diesel": 2.119,
+      "diesel": 2.109,
       "e5": 1.839,
       "e10": 1.779,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
-      "diesel": -0.05,
+      "diesel": -0.06,
       "e5": -0.17,
       "e10": -0.17,
       "hvo": null
@@ -43,14 +43,14 @@
     "brand": "AGIP ENI",
     "distance_km": 8.2,
     "current": {
-      "diesel": 2.119,
+      "diesel": 2.109,
       "e5": 1.839,
       "e10": 1.779,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
-      "diesel": -0.05,
+      "diesel": -0.06,
       "e5": -0.17,
       "e10": -0.17,
       "hvo": null
@@ -66,7 +66,7 @@
       "e5": 1.839,
       "e10": 1.779,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": -0.05,
@@ -85,12 +85,69 @@
       "e5": 1.839,
       "e10": 1.779,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": -0.05,
       "e5": -0.08,
       "e10": -0.08,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "24616205-2853-41c4-967f-b8b2fbd27241",
+    "station_name": "ENI",
+    "brand": "AGIP ENI",
+    "distance_km": 6.9,
+    "current": {
+      "diesel": 2.089,
+      "e5": 1.769,
+      "e10": 1.709,
+      "hvo": null,
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
+    },
+    "change": {
+      "diesel": -0.07,
+      "e5": -0.01,
+      "e10": -0.01,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "005056a9-4231-1edd-b7d3-7700c0b5500a",
+    "station_name": "ENI",
+    "brand": "AGIP ENI",
+    "distance_km": 7.4,
+    "current": {
+      "diesel": 2.089,
+      "e5": 1.769,
+      "e10": 1.709,
+      "hvo": null,
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
+    },
+    "change": {
+      "diesel": -0.07,
+      "e5": -0.01,
+      "e10": -0.01,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "edd6503a-e7fa-411b-9d96-10dafcd24c2a",
+    "station_name": "TotalEnergies  Tankstelle Solms",
+    "brand": "TotalEnergies",
+    "distance_km": 7.4,
+    "current": {
+      "diesel": 2.089,
+      "e5": 1.769,
+      "e10": 1.709,
+      "hvo": null,
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
+    },
+    "change": {
+      "diesel": -0.07,
+      "e5": -0.01,
+      "e10": -0.01,
       "hvo": null
     }
   },
@@ -104,67 +161,10 @@
       "e5": 1.769,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": -0.06,
-      "e5": -0.01,
-      "e10": -0.01,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "24616205-2853-41c4-967f-b8b2fbd27241",
-    "station_name": "ENI",
-    "brand": "AGIP ENI",
-    "distance_km": 6.9,
-    "current": {
-      "diesel": 2.109,
-      "e5": 1.769,
-      "e10": 1.709,
-      "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
-    },
-    "change": {
-      "diesel": -0.05,
-      "e5": -0.01,
-      "e10": -0.01,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "005056a9-4231-1edd-b7d3-7700c0b5500a",
-    "station_name": "ENI",
-    "brand": "AGIP ENI",
-    "distance_km": 7.4,
-    "current": {
-      "diesel": 2.109,
-      "e5": 1.769,
-      "e10": 1.709,
-      "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
-    },
-    "change": {
-      "diesel": -0.05,
-      "e5": -0.01,
-      "e10": -0.01,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "edd6503a-e7fa-411b-9d96-10dafcd24c2a",
-    "station_name": "TotalEnergies  Tankstelle Solms",
-    "brand": "TotalEnergies",
-    "distance_km": 7.4,
-    "current": {
-      "diesel": 2.109,
-      "e5": 1.769,
-      "e10": 1.709,
-      "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
-    },
-    "change": {
-      "diesel": -0.05,
       "e5": -0.01,
       "e10": -0.01,
       "hvo": null
@@ -176,14 +176,14 @@
     "brand": "Roth- Energie",
     "distance_km": 7.7,
     "current": {
-      "diesel": 2.099,
+      "diesel": 2.089,
       "e5": 1.759,
       "e10": 1.699,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
-      "diesel": -0.05,
+      "diesel": -0.06,
       "e5": -0.01,
       "e10": -0.01,
       "hvo": null
@@ -195,14 +195,14 @@
     "brand": "AVIA",
     "distance_km": 12.1,
     "current": {
-      "diesel": 2.109,
+      "diesel": 2.099,
       "e5": 1.799,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
-      "diesel": -0.05,
+      "diesel": -0.06,
       "e5": 0.0,
       "e10": 0.0,
       "hvo": null
@@ -214,14 +214,14 @@
     "brand": "JET",
     "distance_km": 12.3,
     "current": {
-      "diesel": 2.099,
+      "diesel": 2.089,
       "e5": 1.789,
       "e10": 1.729,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
-      "diesel": -0.05,
+      "diesel": -0.06,
       "e5": 0.0,
       "e10": 0.0,
       "hvo": null
@@ -233,14 +233,14 @@
     "brand": "Roth- Energie",
     "distance_km": 12.6,
     "current": {
-      "diesel": 2.099,
+      "diesel": 2.089,
       "e5": 1.789,
       "e10": 1.729,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
-      "diesel": -0.05,
+      "diesel": -0.06,
       "e5": 0.0,
       "e10": 0.0,
       "hvo": null
@@ -252,14 +252,14 @@
     "brand": "Mengin",
     "distance_km": 13.2,
     "current": {
-      "diesel": 2.099,
+      "diesel": 2.089,
       "e5": 1.759,
       "e10": 1.699,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
-      "diesel": -0.05,
+      "diesel": -0.06,
       "e5": -0.01,
       "e10": -0.01,
       "hvo": null
@@ -271,14 +271,14 @@
     "brand": "JET",
     "distance_km": 13.2,
     "current": {
-      "diesel": 2.099,
+      "diesel": 2.089,
       "e5": 1.819,
       "e10": 1.759,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
-      "diesel": -0.05,
+      "diesel": -0.06,
       "e5": 0.01,
       "e10": 0.01,
       "hvo": null
@@ -290,14 +290,14 @@
     "brand": "Access",
     "distance_km": 13.7,
     "current": {
-      "diesel": 2.099,
+      "diesel": 2.089,
       "e5": 1.819,
       "e10": 1.759,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
-      "diesel": -0.05,
+      "diesel": -0.06,
       "e5": 0.01,
       "e10": 0.01,
       "hvo": null
@@ -309,14 +309,14 @@
     "brand": "AVIA",
     "distance_km": 13.7,
     "current": {
-      "diesel": 2.109,
+      "diesel": 2.099,
       "e5": 1.799,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
-      "diesel": -0.05,
+      "diesel": -0.06,
       "e5": 0.0,
       "e10": 0.0,
       "hvo": null
@@ -328,16 +328,92 @@
     "brand": "Shell",
     "distance_km": 15.7,
     "current": {
-      "diesel": 2.109,
+      "diesel": 2.099,
       "e5": 1.799,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
-      "diesel": -0.05,
+      "diesel": -0.06,
       "e5": 0.0,
       "e10": 0.0,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "d92bf8aa-66ac-4bf9-a49f-ccf1376e160d",
+    "station_name": "Auto Bergner UG & Co. KG",
+    "brand": "ED",
+    "distance_km": 4.8,
+    "current": {
+      "diesel": 1.919,
+      "e5": 1.729,
+      "e10": 1.669,
+      "hvo": null,
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
+    },
+    "change": {
+      "diesel": -0.04,
+      "e5": -0.02,
+      "e10": -0.02,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "98031106-362c-4497-81e3-2960479a97cc",
+    "station_name": "AVIA XPress",
+    "brand": "AVIA XPress",
+    "distance_km": 3.5,
+    "current": {
+      "diesel": 1.989,
+      "e5": 1.739,
+      "e10": 1.689,
+      "hvo": null,
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
+    },
+    "change": {
+      "diesel": -0.01,
+      "e5": -0.03,
+      "e10": -0.03,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "1ca9e48b-4acc-482e-9cc0-2eaf90b9523b",
+    "station_name": "Bft Sinn Wetzlarerstraße 47",
+    "brand": "bft",
+    "distance_km": 10.8,
+    "current": {
+      "diesel": 1.939,
+      "e5": 1.699,
+      "e10": 1.669,
+      "hvo": null,
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
+    },
+    "change": {
+      "diesel": 0.0,
+      "e5": -0.03,
+      "e10": -0.02,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "8b04490b-08f6-417f-bc36-393cf25eebf6",
+    "station_name": "Metz GmbH",
+    "brand": "Metz GmbH",
+    "distance_km": 11.6,
+    "current": {
+      "diesel": 1.939,
+      "e5": 1.689,
+      "e10": 1.659,
+      "hvo": null,
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
+    },
+    "change": {
+      "diesel": 0.0,
+      "e5": -0.03,
+      "e10": -0.01,
       "hvo": null
     }
   },
@@ -351,7 +427,7 @@
       "e5": 1.769,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": -0.03,
@@ -370,7 +446,7 @@
       "e5": 1.739,
       "e10": 1.679,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -389,50 +465,12 @@
       "e5": 1.739,
       "e10": 1.679,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": 0.0,
       "e5": -0.03,
       "e10": -0.03,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "98031106-362c-4497-81e3-2960479a97cc",
-    "station_name": "AVIA XPress",
-    "brand": "AVIA XPress",
-    "distance_km": 3.5,
-    "current": {
-      "diesel": 1.989,
-      "e5": 1.749,
-      "e10": 1.699,
-      "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
-    },
-    "change": {
-      "diesel": -0.01,
-      "e5": -0.02,
-      "e10": -0.02,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "d92bf8aa-66ac-4bf9-a49f-ccf1376e160d",
-    "station_name": "Auto Bergner UG & Co. KG",
-    "brand": "ED",
-    "distance_km": 4.8,
-    "current": {
-      "diesel": 1.949,
-      "e5": 1.729,
-      "e10": 1.669,
-      "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
-    },
-    "change": {
-      "diesel": -0.01,
-      "e5": -0.02,
-      "e10": -0.02,
       "hvo": null
     }
   },
@@ -446,7 +484,7 @@
       "e5": 1.729,
       "e10": null,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -465,26 +503,7 @@
       "e5": 1.739,
       "e10": 1.679,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
-    },
-    "change": {
-      "diesel": 0.0,
-      "e5": -0.02,
-      "e10": -0.02,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "1ca9e48b-4acc-482e-9cc0-2eaf90b9523b",
-    "station_name": "Bft Sinn Wetzlarerstraße 47",
-    "brand": "bft",
-    "distance_km": 10.8,
-    "current": {
-      "diesel": 1.939,
-      "e5": 1.709,
-      "e10": 1.669,
-      "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -503,7 +522,7 @@
       "e5": 1.719,
       "e10": 1.659,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": -0.01,
@@ -522,7 +541,7 @@
       "e5": 1.719,
       "e10": 1.659,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": -0.01,
@@ -541,7 +560,7 @@
       "e5": 1.759,
       "e10": 1.699,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": -0.01,
@@ -560,7 +579,7 @@
       "e5": 1.759,
       "e10": 1.699,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": -0.01,
@@ -579,7 +598,7 @@
       "e5": 1.779,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": -0.01,
@@ -598,31 +617,12 @@
       "e5": 1.759,
       "e10": 1.699,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": -0.01,
       "e5": 0.0,
       "e10": 0.0,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "8b04490b-08f6-417f-bc36-393cf25eebf6",
-    "station_name": "Metz GmbH",
-    "brand": "Metz GmbH",
-    "distance_km": 11.6,
-    "current": {
-      "diesel": 1.939,
-      "e5": 1.709,
-      "e10": 1.659,
-      "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
-    },
-    "change": {
-      "diesel": 0.0,
-      "e5": -0.01,
-      "e10": -0.01,
       "hvo": null
     }
   },
@@ -636,7 +636,7 @@
       "e5": 1.759,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": -0.01,
@@ -655,7 +655,7 @@
       "e5": 1.729,
       "e10": 1.669,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -674,7 +674,7 @@
       "e5": 1.769,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -693,7 +693,7 @@
       "e5": 1.739,
       "e10": 1.679,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": -0.01,
@@ -712,7 +712,7 @@
       "e5": 1.739,
       "e10": 1.679,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": -0.01,
@@ -731,7 +731,7 @@
       "e5": 2.409,
       "e10": 2.349,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -750,7 +750,7 @@
       "e5": 2.409,
       "e10": 2.349,
       "hvo": null,
-      "timestamp": "2026-12-17T00:51:10.506553+00:00"
+      "timestamp": "2026-12-17T07:02:30.766100+00:00"
     },
     "change": {
       "diesel": 0.0,
