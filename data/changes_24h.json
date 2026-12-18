@@ -9,7 +9,7 @@
       "e5": 2.009,
       "e10": 1.949,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.06,
@@ -28,7 +28,7 @@
       "e5": 1.989,
       "e10": 1.929,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.05,
@@ -47,7 +47,7 @@
       "e5": 1.989,
       "e10": 1.929,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.05,
@@ -66,7 +66,7 @@
       "e5": 1.779,
       "e10": 1.809,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.13,
@@ -85,7 +85,7 @@
       "e5": 1.769,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.05,
@@ -104,7 +104,7 @@
       "e5": 1.769,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.05,
@@ -123,7 +123,7 @@
       "e5": 1.769,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.05,
@@ -142,7 +142,7 @@
       "e5": 1.769,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.05,
@@ -161,7 +161,7 @@
       "e5": 1.759,
       "e10": 1.699,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.05,
@@ -180,12 +180,50 @@
       "e5": 1.799,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.05,
-      "e5": -0.03,
-      "e10": -0.03,
+      "e5": 0.0,
+      "e10": 0.0,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "51d4b5de-a095-1aa0-e100-80009459e03a",
+    "station_name": "JET WETZLAR BRAUNFELSER STR. 53",
+    "brand": "JET",
+    "distance_km": 12.3,
+    "current": {
+      "diesel": 2.149,
+      "e5": 1.789,
+      "e10": 1.729,
+      "hvo": null,
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
+    },
+    "change": {
+      "diesel": 0.05,
+      "e5": 0.0,
+      "e10": 0.0,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "aa842438-c80d-46c1-828f-2cadb756d011",
+    "station_name": "Tankstelle Wetzlar",
+    "brand": "Roth- Energie",
+    "distance_km": 12.6,
+    "current": {
+      "diesel": 2.149,
+      "e5": 1.789,
+      "e10": 1.729,
+      "hvo": null,
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
+    },
+    "change": {
+      "diesel": 0.05,
+      "e5": 0.0,
+      "e10": 0.0,
       "hvo": null
     }
   },
@@ -199,12 +237,31 @@
       "e5": 1.759,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.05,
       "e5": 0.0,
       "e10": 0.01,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "51d4b4a6-a095-1aa0-e100-80009459e03a",
+    "station_name": "JET WETZLAR HERMANNSTEINER STR. 67",
+    "brand": "JET",
+    "distance_km": 13.2,
+    "current": {
+      "diesel": 2.149,
+      "e5": 1.789,
+      "e10": 1.729,
+      "hvo": null,
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
+    },
+    "change": {
+      "diesel": 0.05,
+      "e5": -0.03,
+      "e10": -0.03,
       "hvo": null
     }
   },
@@ -218,12 +275,31 @@
       "e5": 1.869,
       "e10": 1.809,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.05,
       "e5": 0.03,
       "e10": 0.03,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "175ab015-139e-4515-9978-ea4e3679cf7a",
+    "station_name": "Access Tankstelle Wetzlar",
+    "brand": "Access",
+    "distance_km": 13.7,
+    "current": {
+      "diesel": 2.149,
+      "e5": 1.789,
+      "e10": 1.729,
+      "hvo": null,
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
+    },
+    "change": {
+      "diesel": 0.05,
+      "e5": -0.03,
+      "e10": -0.03,
       "hvo": null
     }
   },
@@ -237,12 +313,12 @@
       "e5": 1.799,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.05,
-      "e5": -0.03,
-      "e10": -0.03,
+      "e5": 0.0,
+      "e10": 0.0,
       "hvo": null
     }
   },
@@ -256,12 +332,31 @@
       "e5": 1.869,
       "e10": 1.809,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.05,
       "e5": 0.03,
       "e10": 0.03,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "db4593f8-3225-4ca6-8709-fedffb306d35",
+    "station_name": "Shell Wetzlar Frankfurter Str. 95",
+    "brand": "Shell",
+    "distance_km": 15.7,
+    "current": {
+      "diesel": 2.159,
+      "e5": 1.799,
+      "e10": 1.739,
+      "hvo": null,
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
+    },
+    "change": {
+      "diesel": 0.05,
+      "e5": 0.0,
+      "e10": 0.0,
       "hvo": null
     }
   },
@@ -275,12 +370,12 @@
       "e5": 1.759,
       "e10": 1.699,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.04,
-      "e5": 0.01,
-      "e10": 0.01,
+      "e5": 0.03,
+      "e10": 0.03,
       "hvo": null
     }
   },
@@ -294,12 +389,31 @@
       "e5": 1.769,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.04,
       "e5": 0.01,
       "e10": 0.01,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "51d4b54d-a095-1aa0-e100-80009459e03a",
+    "station_name": "JET WEILBURG JOHANN-ERNST-STR. 1",
+    "brand": "JET",
+    "distance_km": 7.8,
+    "current": {
+      "diesel": 1.989,
+      "e5": 1.759,
+      "e10": 1.699,
+      "hvo": null,
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
+    },
+    "change": {
+      "diesel": 0.04,
+      "e5": 0.0,
+      "e10": 0.0,
       "hvo": null
     }
   },
@@ -313,7 +427,7 @@
       "e5": 1.759,
       "e10": 1.699,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.04,
@@ -332,7 +446,7 @@
       "e5": 1.759,
       "e10": null,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.04,
@@ -351,7 +465,7 @@
       "e5": 1.769,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.04,
@@ -370,7 +484,7 @@
       "e5": 1.749,
       "e10": 1.689,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.04,
@@ -389,88 +503,12 @@
       "e5": 1.749,
       "e10": 1.689,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.04,
       "e5": 0.03,
       "e10": 0.03,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "51d4b5de-a095-1aa0-e100-80009459e03a",
-    "station_name": "JET WETZLAR BRAUNFELSER STR. 53",
-    "brand": "JET",
-    "distance_km": 12.3,
-    "current": {
-      "diesel": 2.149,
-      "e5": 1.789,
-      "e10": 1.729,
-      "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
-    },
-    "change": {
-      "diesel": 0.04,
-      "e5": -0.03,
-      "e10": -0.03,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "aa842438-c80d-46c1-828f-2cadb756d011",
-    "station_name": "Tankstelle Wetzlar",
-    "brand": "Roth- Energie",
-    "distance_km": 12.6,
-    "current": {
-      "diesel": 2.149,
-      "e5": 1.789,
-      "e10": 1.729,
-      "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
-    },
-    "change": {
-      "diesel": 0.04,
-      "e5": -0.03,
-      "e10": -0.03,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "51d4b4a6-a095-1aa0-e100-80009459e03a",
-    "station_name": "JET WETZLAR HERMANNSTEINER STR. 67",
-    "brand": "JET",
-    "distance_km": 13.2,
-    "current": {
-      "diesel": 2.149,
-      "e5": 1.789,
-      "e10": 1.729,
-      "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
-    },
-    "change": {
-      "diesel": 0.04,
-      "e5": -0.04,
-      "e10": -0.04,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "175ab015-139e-4515-9978-ea4e3679cf7a",
-    "station_name": "Access Tankstelle Wetzlar",
-    "brand": "Access",
-    "distance_km": 13.7,
-    "current": {
-      "diesel": 2.149,
-      "e5": 1.789,
-      "e10": 1.729,
-      "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
-    },
-    "change": {
-      "diesel": 0.04,
-      "e5": -0.04,
-      "e10": -0.04,
       "hvo": null
     }
   },
@@ -484,7 +522,7 @@
       "e5": 1.779,
       "e10": 1.719,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.04,
@@ -503,12 +541,12 @@
       "e5": 1.749,
       "e10": 1.689,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.04,
-      "e5": -0.01,
-      "e10": -0.01,
+      "e5": 0.01,
+      "e10": 0.01,
       "hvo": null
     }
   },
@@ -522,12 +560,12 @@
       "e5": 1.769,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.04,
-      "e5": -0.01,
-      "e10": -0.01,
+      "e5": 0.03,
+      "e10": 0.03,
       "hvo": null
     }
   },
@@ -541,31 +579,12 @@
       "e5": 1.769,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.04,
-      "e5": -0.01,
-      "e10": -0.01,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "db4593f8-3225-4ca6-8709-fedffb306d35",
-    "station_name": "Shell Wetzlar Frankfurter Str. 95",
-    "brand": "Shell",
-    "distance_km": 15.7,
-    "current": {
-      "diesel": 2.159,
-      "e5": 1.799,
-      "e10": 1.739,
-      "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
-    },
-    "change": {
-      "diesel": 0.04,
-      "e5": -0.03,
-      "e10": -0.03,
+      "e5": 0.03,
+      "e10": 0.03,
       "hvo": null
     }
   },
@@ -579,31 +598,12 @@
       "e5": 1.749,
       "e10": 1.689,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
-      "diesel": 0.03,
-      "e5": -0.02,
-      "e10": -0.02,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "51d4b54d-a095-1aa0-e100-80009459e03a",
-    "station_name": "JET WEILBURG JOHANN-ERNST-STR. 1",
-    "brand": "JET",
-    "distance_km": 7.8,
-    "current": {
-      "diesel": 1.989,
-      "e5": 1.759,
-      "e10": 1.699,
-      "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
-    },
-    "change": {
-      "diesel": 0.01,
-      "e5": -0.02,
-      "e10": -0.02,
+      "diesel": 0.04,
+      "e5": 0.01,
+      "e10": 0.01,
       "hvo": null
     }
   },
@@ -617,31 +617,12 @@
       "e5": 1.719,
       "e10": 1.689,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.0,
-      "e5": -0.02,
-      "e10": 0.01,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "8b04490b-08f6-417f-bc36-393cf25eebf6",
-    "station_name": "Metz GmbH",
-    "brand": "Metz GmbH",
-    "distance_km": 11.6,
-    "current": {
-      "diesel": 1.939,
-      "e5": 1.709,
-      "e10": 1.669,
-      "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
-    },
-    "change": {
-      "diesel": 0.0,
-      "e5": -0.02,
-      "e10": 0.0,
+      "e5": 0.01,
+      "e10": 0.02,
       "hvo": null
     }
   },
@@ -655,7 +636,7 @@
       "e5": 1.789,
       "e10": 1.729,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.01,
@@ -674,11 +655,30 @@
       "e5": 1.759,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.0,
       "e5": 0.01,
+      "e10": 0.01,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "8b04490b-08f6-417f-bc36-393cf25eebf6",
+    "station_name": "Metz GmbH",
+    "brand": "Metz GmbH",
+    "distance_km": 11.6,
+    "current": {
+      "diesel": 1.939,
+      "e5": 1.709,
+      "e10": 1.669,
+      "hvo": null,
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
+    },
+    "change": {
+      "diesel": 0.0,
+      "e5": 0.0,
       "e10": 0.01,
       "hvo": null
     }
@@ -693,12 +693,12 @@
       "e5": 1.769,
       "e10": 1.719,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.0,
-      "e5": -0.01,
-      "e10": -0.01,
+      "e5": 0.01,
+      "e10": 0.01,
       "hvo": null
     }
   },
@@ -712,12 +712,12 @@
       "e5": 1.739,
       "e10": 1.679,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.01,
-      "e5": 0.0,
-      "e10": 0.0,
+      "e5": 0.01,
+      "e10": 0.01,
       "hvo": null
     }
   },
@@ -731,7 +731,7 @@
       "e5": 2.409,
       "e10": 2.349,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -750,7 +750,7 @@
       "e5": 2.409,
       "e10": 2.349,
       "hvo": null,
-      "timestamp": "2026-12-17T23:00:03.354559+00:00"
+      "timestamp": "2026-12-18T02:02:49.398289+00:00"
     },
     "change": {
       "diesel": 0.0,
