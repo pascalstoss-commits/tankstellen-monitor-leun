@@ -57,10 +57,10 @@
   },
   {
     "day": "2026-12-21",
-    "avg_price": 1.832,
+    "avg_price": 1.833,
     "min_price": 1.811,
     "max_price": 1.849,
-    "readings": 99,
-    "snapshots": 3
+    "readings": 119,
+    "snapshots": 4
   }
 ]
