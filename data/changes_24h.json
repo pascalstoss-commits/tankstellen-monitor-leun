@@ -9,7 +9,7 @@
       "e5": 2.409,
       "e10": 2.349,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": -0.06,
@@ -28,7 +28,7 @@
       "e5": 1.809,
       "e10": null,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": -0.02,
@@ -47,12 +47,183 @@
       "e5": 1.819,
       "e10": 1.759,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": -0.02,
       "e5": -0.01,
       "e10": -0.01,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "c2b95d43-704e-456f-914d-e563646cc2da",
+    "station_name": "AVIA Tankstelle",
+    "brand": "AVIA",
+    "distance_km": 12.1,
+    "current": {
+      "diesel": 2.089,
+      "e5": 1.799,
+      "e10": 1.739,
+      "hvo": null,
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
+    },
+    "change": {
+      "diesel": 0.0,
+      "e5": -0.02,
+      "e10": -0.02,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "51d4b5de-a095-1aa0-e100-80009459e03a",
+    "station_name": "JET WETZLAR BRAUNFELSER STR. 53",
+    "brand": "JET",
+    "distance_km": 12.3,
+    "current": {
+      "diesel": 2.079,
+      "e5": 1.789,
+      "e10": 1.729,
+      "hvo": null,
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
+    },
+    "change": {
+      "diesel": 0.0,
+      "e5": -0.02,
+      "e10": -0.02,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "55e9a426-fb80-45b0-9171-87d561b88b0c",
+    "station_name": "Esso Tankstelle",
+    "brand": "ESSO",
+    "distance_km": 12.3,
+    "current": {
+      "diesel": 2.099,
+      "e5": 1.879,
+      "e10": 1.819,
+      "hvo": null,
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
+    },
+    "change": {
+      "diesel": -0.02,
+      "e5": 0.0,
+      "e10": 0.0,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "aa842438-c80d-46c1-828f-2cadb756d011",
+    "station_name": "Tankstelle Wetzlar",
+    "brand": "Roth- Energie",
+    "distance_km": 12.6,
+    "current": {
+      "diesel": 2.079,
+      "e5": 1.789,
+      "e10": 1.729,
+      "hvo": null,
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
+    },
+    "change": {
+      "diesel": 0.0,
+      "e5": -0.02,
+      "e10": -0.02,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "51d4b4a6-a095-1aa0-e100-80009459e03a",
+    "station_name": "JET WETZLAR HERMANNSTEINER STR. 67",
+    "brand": "JET",
+    "distance_km": 13.2,
+    "current": {
+      "diesel": 2.079,
+      "e5": 1.789,
+      "e10": 1.729,
+      "hvo": null,
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
+    },
+    "change": {
+      "diesel": 0.0,
+      "e5": -0.02,
+      "e10": -0.02,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "175ab015-139e-4515-9978-ea4e3679cf7a",
+    "station_name": "Access Tankstelle Wetzlar",
+    "brand": "Access",
+    "distance_km": 13.7,
+    "current": {
+      "diesel": 2.079,
+      "e5": 1.789,
+      "e10": 1.729,
+      "hvo": null,
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
+    },
+    "change": {
+      "diesel": 0.0,
+      "e5": -0.02,
+      "e10": -0.02,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "f0388b43-f365-4bde-8550-de43a21ea056",
+    "station_name": "AVIA Tankstelle",
+    "brand": "AVIA",
+    "distance_km": 13.7,
+    "current": {
+      "diesel": 2.089,
+      "e5": 1.799,
+      "e10": 1.739,
+      "hvo": null,
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
+    },
+    "change": {
+      "diesel": 0.0,
+      "e5": -0.02,
+      "e10": -0.02,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "db4593f8-3225-4ca6-8709-fedffb306d35",
+    "station_name": "Shell Wetzlar Frankfurter Str. 95",
+    "brand": "Shell",
+    "distance_km": 15.7,
+    "current": {
+      "diesel": 2.089,
+      "e5": 1.799,
+      "e10": 1.739,
+      "hvo": null,
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
+    },
+    "change": {
+      "diesel": 0.0,
+      "e5": -0.02,
+      "e10": -0.02,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "099f7a03-ab8e-4726-8e19-1f639235ab75",
+    "station_name": "Aral Tankstelle",
+    "brand": "ARAL",
+    "distance_km": 3.6,
+    "current": {
+      "diesel": 2.089,
+      "e5": 1.799,
+      "e10": 1.739,
+      "hvo": null,
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
+    },
+    "change": {
+      "diesel": -0.01,
+      "e5": 0.0,
+      "e10": 0.0,
       "hvo": null
     }
   },
@@ -66,7 +237,45 @@
       "e5": 1.729,
       "e10": 1.679,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
+    },
+    "change": {
+      "diesel": 0.0,
+      "e5": -0.01,
+      "e10": -0.01,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "25c8c38d-c34f-4f8b-953d-0f200c28c27c",
+    "station_name": "Aral Tankstelle",
+    "brand": "ARAL",
+    "distance_km": 13.4,
+    "current": {
+      "diesel": 2.099,
+      "e5": 1.819,
+      "e10": 1.759,
+      "hvo": null,
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
+    },
+    "change": {
+      "diesel": 0.0,
+      "e5": -0.01,
+      "e10": -0.01,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "52a8039f-60c5-49be-9ddd-91f54298c22c",
+    "station_name": "Aral Tankstelle",
+    "brand": "ARAL",
+    "distance_km": 13.8,
+    "current": {
+      "diesel": 2.099,
+      "e5": 1.819,
+      "e10": 1.759,
+      "hvo": null,
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -85,7 +294,7 @@
       "e5": 1.749,
       "e10": 1.689,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -104,7 +313,7 @@
       "e5": 1.759,
       "e10": 1.699,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -123,7 +332,7 @@
       "e5": 1.759,
       "e10": 1.699,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -142,26 +351,7 @@
       "e5": 1.789,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
-    },
-    "change": {
-      "diesel": 0.0,
-      "e5": 0.0,
-      "e10": 0.0,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "099f7a03-ab8e-4726-8e19-1f639235ab75",
-    "station_name": "Aral Tankstelle",
-    "brand": "ARAL",
-    "distance_km": 3.6,
-    "current": {
-      "diesel": 2.099,
-      "e5": 1.799,
-      "e10": 1.739,
-      "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -180,7 +370,7 @@
       "e5": 1.789,
       "e10": 1.729,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -199,7 +389,7 @@
       "e5": 1.799,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -218,7 +408,7 @@
       "e5": 1.799,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -237,7 +427,7 @@
       "e5": 1.799,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -256,7 +446,7 @@
       "e5": 1.799,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -275,7 +465,7 @@
       "e5": 1.789,
       "e10": 1.729,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -294,7 +484,7 @@
       "e5": 1.879,
       "e10": 1.819,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -313,7 +503,7 @@
       "e5": 1.789,
       "e10": 1.729,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -332,7 +522,7 @@
       "e5": 1.799,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -351,7 +541,7 @@
       "e5": 1.789,
       "e10": 1.729,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -370,7 +560,7 @@
       "e5": 1.879,
       "e10": 1.819,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -389,7 +579,7 @@
       "e5": 2.409,
       "e10": 2.349,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -408,7 +598,7 @@
       "e5": 1.739,
       "e10": 1.709,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -427,7 +617,7 @@
       "e5": 1.779,
       "e10": 1.719,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -446,83 +636,7 @@
       "e5": 1.779,
       "e10": 1.719,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
-    },
-    "change": {
-      "diesel": 0.0,
-      "e5": 0.0,
-      "e10": 0.0,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "c2b95d43-704e-456f-914d-e563646cc2da",
-    "station_name": "AVIA Tankstelle",
-    "brand": "AVIA",
-    "distance_km": 12.1,
-    "current": {
-      "diesel": 2.089,
-      "e5": 1.819,
-      "e10": 1.759,
-      "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
-    },
-    "change": {
-      "diesel": 0.0,
-      "e5": 0.0,
-      "e10": 0.0,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "51d4b5de-a095-1aa0-e100-80009459e03a",
-    "station_name": "JET WETZLAR BRAUNFELSER STR. 53",
-    "brand": "JET",
-    "distance_km": 12.3,
-    "current": {
-      "diesel": 2.079,
-      "e5": 1.809,
-      "e10": 1.749,
-      "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
-    },
-    "change": {
-      "diesel": 0.0,
-      "e5": 0.0,
-      "e10": 0.0,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "55e9a426-fb80-45b0-9171-87d561b88b0c",
-    "station_name": "Esso Tankstelle",
-    "brand": "ESSO",
-    "distance_km": 12.3,
-    "current": {
-      "diesel": 2.119,
-      "e5": 1.879,
-      "e10": 1.819,
-      "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
-    },
-    "change": {
-      "diesel": 0.0,
-      "e5": 0.0,
-      "e10": 0.0,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "aa842438-c80d-46c1-828f-2cadb756d011",
-    "station_name": "Tankstelle Wetzlar",
-    "brand": "Roth- Energie",
-    "distance_km": 12.6,
-    "current": {
-      "diesel": 2.079,
-      "e5": 1.809,
-      "e10": 1.749,
-      "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -541,7 +655,7 @@
       "e5": 1.789,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -560,102 +674,7 @@
       "e5": 1.829,
       "e10": 1.769,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
-    },
-    "change": {
-      "diesel": 0.0,
-      "e5": 0.0,
-      "e10": 0.0,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "51d4b4a6-a095-1aa0-e100-80009459e03a",
-    "station_name": "JET WETZLAR HERMANNSTEINER STR. 67",
-    "brand": "JET",
-    "distance_km": 13.2,
-    "current": {
-      "diesel": 2.079,
-      "e5": 1.809,
-      "e10": 1.749,
-      "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
-    },
-    "change": {
-      "diesel": 0.0,
-      "e5": 0.0,
-      "e10": 0.0,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "25c8c38d-c34f-4f8b-953d-0f200c28c27c",
-    "station_name": "Aral Tankstelle",
-    "brand": "ARAL",
-    "distance_km": 13.4,
-    "current": {
-      "diesel": 2.099,
-      "e5": 1.829,
-      "e10": 1.769,
-      "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
-    },
-    "change": {
-      "diesel": 0.0,
-      "e5": 0.0,
-      "e10": 0.0,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "175ab015-139e-4515-9978-ea4e3679cf7a",
-    "station_name": "Access Tankstelle Wetzlar",
-    "brand": "Access",
-    "distance_km": 13.7,
-    "current": {
-      "diesel": 2.079,
-      "e5": 1.809,
-      "e10": 1.749,
-      "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
-    },
-    "change": {
-      "diesel": 0.0,
-      "e5": 0.0,
-      "e10": 0.0,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "f0388b43-f365-4bde-8550-de43a21ea056",
-    "station_name": "AVIA Tankstelle",
-    "brand": "AVIA",
-    "distance_km": 13.7,
-    "current": {
-      "diesel": 2.089,
-      "e5": 1.819,
-      "e10": 1.759,
-      "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
-    },
-    "change": {
-      "diesel": 0.0,
-      "e5": 0.0,
-      "e10": 0.0,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "52a8039f-60c5-49be-9ddd-91f54298c22c",
-    "station_name": "Aral Tankstelle",
-    "brand": "ARAL",
-    "distance_km": 13.8,
-    "current": {
-      "diesel": 2.099,
-      "e5": 1.829,
-      "e10": 1.769,
-      "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -674,7 +693,7 @@
       "e5": 1.799,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -693,7 +712,7 @@
       "e5": 1.799,
       "e10": 1.739,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -712,7 +731,7 @@
       "e5": 1.809,
       "e10": 1.749,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
@@ -731,26 +750,7 @@
       "e5": 1.809,
       "e10": 1.749,
       "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
-    },
-    "change": {
-      "diesel": 0.0,
-      "e5": 0.0,
-      "e10": 0.0,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "db4593f8-3225-4ca6-8709-fedffb306d35",
-    "station_name": "Shell Wetzlar Frankfurter Str. 95",
-    "brand": "Shell",
-    "distance_km": 15.7,
-    "current": {
-      "diesel": 2.089,
-      "e5": 1.819,
-      "e10": 1.759,
-      "hvo": null,
-      "timestamp": "2026-12-26T02:15:23.194907+00:00"
+      "timestamp": "2026-12-26T08:57:30.161727+00:00"
     },
     "change": {
       "diesel": 0.0,
