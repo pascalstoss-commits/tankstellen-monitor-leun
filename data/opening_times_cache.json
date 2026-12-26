@@ -266,22 +266,22 @@
     "openingTimes": [
       {
         "text": "Sonntag, Feiertag",
-        "start": "08:00:00",
-        "end": "00:00:00"
-      },
-      {
-        "text": "Sonntag, Feiertag",
         "start": "00:00:00",
         "end": "00:30:00"
       },
       {
-        "text": "Mo-Fr",
-        "start": "05:00:00",
+        "text": "Sonntag, Feiertag",
+        "start": "08:00:00",
         "end": "00:00:00"
       },
       {
         "text": "Samstag",
         "start": "06:00:00",
+        "end": "00:00:00"
+      },
+      {
+        "text": "Mo-Fr",
+        "start": "05:00:00",
         "end": "00:00:00"
       }
     ],
@@ -412,7 +412,7 @@
     "isOpen": true,
     "e5": 1.809,
     "e10": null,
-    "diesel": 2.019,
+    "diesel": 1.999,
     "lat": 50.495503,
     "lng": 8.196106,
     "state": null
@@ -429,9 +429,9 @@
     "overrides": [],
     "wholeDay": true,
     "isOpen": true,
-    "e5": 1.829,
-    "e10": 1.769,
-    "diesel": 2.029,
+    "e5": 1.819,
+    "e10": 1.759,
+    "diesel": 2.009,
     "lat": 50.4989591,
     "lng": 8.1838982,
     "state": null
@@ -518,8 +518,8 @@
     "overrides": [],
     "wholeDay": true,
     "isOpen": true,
-    "e5": 1.739,
-    "e10": 1.689,
+    "e5": 1.729,
+    "e10": 1.679,
     "diesel": 1.949,
     "lat": 50.654991,
     "lng": 8.321573,
@@ -605,13 +605,13 @@
     "place": "WETZLAR",
     "openingTimes": [
       {
-        "text": "Sonntag, Feiertag",
-        "start": "08:00:00",
+        "text": "Mo-Fr",
+        "start": "05:30:00",
         "end": "22:00:00"
       },
       {
-        "text": "Mo-Fr",
-        "start": "05:30:00",
+        "text": "Sonntag, Feiertag",
+        "start": "08:00:00",
         "end": "22:00:00"
       },
       {
@@ -621,7 +621,7 @@
       }
     ],
     "overrides": [
-      "25.12.2026, 09:00:00 - 25.12.2026, 22:00:00: geöffnet"
+      "26.12.2026, 09:00:00 - 26.12.2026, 22:00:00: geöffnet"
     ],
     "wholeDay": false,
     "isOpen": false,
@@ -700,5 +700,5 @@
     "lng": 8.290949,
     "state": null
   },
-  "_fetched_date": "2026-12-25"
+  "_fetched_date": "2026-12-26"
 }
