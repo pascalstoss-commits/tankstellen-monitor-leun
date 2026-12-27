@@ -248,8 +248,8 @@
     "overrides": [],
     "wholeDay": false,
     "isOpen": false,
-    "e5": 1.879,
-    "e10": 1.819,
+    "e5": 1.919,
+    "e10": 1.859,
     "diesel": 2.099,
     "lat": 50.602748,
     "lng": 8.381792,
@@ -372,8 +372,8 @@
     "overrides": [],
     "wholeDay": false,
     "isOpen": false,
-    "e5": 1.879,
-    "e10": 1.819,
+    "e5": 1.919,
+    "e10": 1.859,
     "diesel": 2.099,
     "lat": 50.607457126601,
     "lng": 8.383106274743,
@@ -412,7 +412,7 @@
     "isOpen": true,
     "e5": 1.809,
     "e10": null,
-    "diesel": 1.999,
+    "diesel": 2.019,
     "lat": 50.495503,
     "lng": 8.196106,
     "state": null
@@ -431,7 +431,7 @@
     "isOpen": true,
     "e5": 1.819,
     "e10": 1.759,
-    "diesel": 2.009,
+    "diesel": 2.029,
     "lat": 50.4989591,
     "lng": 8.1838982,
     "state": null
@@ -620,9 +620,7 @@
         "end": "22:00:00"
       }
     ],
-    "overrides": [
-      "26.12.2026, 09:00:00 - 26.12.2026, 22:00:00: geöffnet"
-    ],
+    "overrides": [],
     "wholeDay": false,
     "isOpen": false,
     "e5": 1.809,
@@ -655,8 +653,8 @@
     "overrides": [],
     "wholeDay": false,
     "isOpen": false,
-    "e5": 1.879,
-    "e10": 1.819,
+    "e5": 1.919,
+    "e10": 1.859,
     "diesel": 2.119,
     "lat": 50.586093,
     "lng": 8.472626,
@@ -700,5 +698,5 @@
     "lng": 8.290949,
     "state": null
   },
-  "_fetched_date": "2026-12-26"
+  "_fetched_date": "2026-12-27"
 }

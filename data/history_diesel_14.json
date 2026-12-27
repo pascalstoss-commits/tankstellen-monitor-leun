@@ -1,11 +1,11 @@
 [
   {
     "day": "2026-12-13",
-    "avg_price": 2.094,
-    "min_price": 2.056,
+    "avg_price": 2.112,
+    "min_price": 2.112,
     "max_price": 2.112,
-    "readings": 59,
-    "snapshots": 2
+    "readings": 40,
+    "snapshots": 1
   },
   {
     "day": "2026-12-14",
@@ -110,5 +110,13 @@
     "max_price": 2.094,
     "readings": 153,
     "snapshots": 5
+  },
+  {
+    "day": "2026-12-27",
+    "avg_price": 2.085,
+    "min_price": 2.085,
+    "max_price": 2.085,
+    "readings": 19,
+    "snapshots": 1
   }
 ]
