@@ -429,8 +429,8 @@
     "overrides": [],
     "wholeDay": true,
     "isOpen": true,
-    "e5": 1.819,
-    "e10": 1.759,
+    "e5": 1.829,
+    "e10": 1.769,
     "diesel": 2.029,
     "lat": 50.4989591,
     "lng": 8.1838982,
@@ -464,7 +464,7 @@
     "overrides": [],
     "wholeDay": false,
     "isOpen": false,
-    "e5": 1.739,
+    "e5": 1.759,
     "e10": 1.709,
     "diesel": 1.949,
     "lat": 50.6468,
@@ -518,8 +518,8 @@
     "overrides": [],
     "wholeDay": true,
     "isOpen": true,
-    "e5": 1.729,
-    "e10": 1.679,
+    "e5": 1.759,
+    "e10": 1.699,
     "diesel": 1.949,
     "lat": 50.654991,
     "lng": 8.321573,
@@ -698,5 +698,5 @@
     "lng": 8.290949,
     "state": null
   },
-  "_fetched_date": "2026-12-27"
+  "_fetched_date": "2026-12-28"
 }
