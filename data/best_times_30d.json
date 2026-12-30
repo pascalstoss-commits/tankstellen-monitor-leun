@@ -8,8 +8,8 @@
     "slots": [
       {
         "slot": "00:00",
-        "avg_price": 2.09,
-        "samples": 2
+        "avg_price": 2.088,
+        "samples": 3
       },
       {
         "slot": "00:30",
@@ -173,8 +173,8 @@
       },
       {
         "slot": "20:00",
-        "avg_price": 2.081,
-        "samples": 2
+        "avg_price": 2.073,
+        "samples": 1
       },
       {
         "slot": "20:30",
@@ -222,8 +222,8 @@
     "slots": [
       {
         "slot": "00:00",
-        "avg_price": 1.863,
-        "samples": 2
+        "avg_price": 1.869,
+        "samples": 3
       },
       {
         "slot": "00:30",
@@ -387,8 +387,8 @@
       },
       {
         "slot": "20:00",
-        "avg_price": 1.849,
-        "samples": 2
+        "avg_price": 1.844,
+        "samples": 1
       },
       {
         "slot": "20:30",
@@ -436,8 +436,8 @@
     "slots": [
       {
         "slot": "00:00",
-        "avg_price": 1.808,
-        "samples": 2
+        "avg_price": 1.814,
+        "samples": 3
       },
       {
         "slot": "00:30",
@@ -601,8 +601,8 @@
       },
       {
         "slot": "20:00",
-        "avg_price": 1.791,
-        "samples": 2
+        "avg_price": 1.786,
+        "samples": 1
       },
       {
         "slot": "20:30",
