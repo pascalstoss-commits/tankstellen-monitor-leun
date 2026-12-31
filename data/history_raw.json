@@ -19,7 +19,7 @@
     "e5": 1.829,
     "e10": 1.779,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -55,12 +55,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 06:00 Uhr",
     "diesel": 2.069,
     "e5": 1.829,
     "e10": 1.769,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -79,23 +79,17 @@
     "is_open": false,
     "opening_times": [
       {
-        "text": "Mo-Fr",
+        "text": "Montag",
         "start": "06:00:00",
         "end": "19:30:00"
       },
       {
-        "text": "Samstag",
-        "start": "06:30:00",
-        "end": "17:30:00"
-      },
-      {
-        "text": "Sonntag, Feiertag",
+        "text": "Feiertag",
         "start": "09:00:00",
         "end": "17:00:00"
       }
     ],
     "opening_overrides": [
-      "30.12.2026, 00:00:00 - 31.12.2026, 00:00:00: geschlossen",
       "31.12.2026, 00:00:00 - 01.01.2027, 00:00:00: geschlossen",
       "01.01.2027, 00:00:00 - 02.01.2027, 00:00:00: geschlossen",
       "02.01.2027, 00:00:00 - 03.01.2027, 00:00:00: geschlossen",
@@ -107,7 +101,7 @@
     "e5": 1.819,
     "e10": 1.759,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -143,12 +137,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 06:00 Uhr",
     "diesel": 2.069,
     "e5": 1.829,
     "e10": 1.769,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -184,12 +178,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 05:00 Uhr",
     "diesel": 2.069,
     "e5": 1.829,
     "e10": 1.769,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -214,7 +208,7 @@
     "e5": 1.829,
     "e10": 1.769,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -239,7 +233,7 @@
     "e5": 1.829,
     "e10": 1.769,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -264,7 +258,7 @@
     "e5": 1.819,
     "e10": 1.759,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -305,12 +299,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 05:00 Uhr",
     "diesel": 2.079,
     "e5": 1.949,
     "e10": 1.889,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -326,13 +320,8 @@
     "lat": 50.48204,
     "lng": 8.28443,
     "distance_km": 7.8,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [
-      {
-        "text": "Mo-Fr",
-        "start": "05:00:00",
-        "end": "00:00:00"
-      },
       {
         "text": "Sonntag, Feiertag",
         "start": "00:00:00",
@@ -347,16 +336,23 @@
         "text": "Samstag",
         "start": "06:00:00",
         "end": "00:00:00"
+      },
+      {
+        "text": "Mo-Fr",
+        "start": "05:00:00",
+        "end": "00:00:00"
       }
     ],
-    "opening_overrides": [],
+    "opening_overrides": [
+      "31.12.2026, 05:00:00 - 31.12.2026, 18:00:00: geöffnet"
+    ],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 05:00 Uhr",
     "diesel": 2.009,
     "e5": 1.819,
     "e10": 1.759,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -392,12 +388,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 05:00 Uhr",
     "diesel": 2.019,
     "e5": 1.829,
     "e10": 1.769,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -422,7 +418,7 @@
     "e5": 1.819,
     "e10": 1.759,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -453,12 +449,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 05:30 Uhr",
     "diesel": 2.079,
     "e5": 1.949,
     "e10": 1.889,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -483,7 +479,7 @@
     "e5": 2.409,
     "e10": 2.349,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -508,7 +504,7 @@
     "e5": 1.839,
     "e10": null,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -533,7 +529,7 @@
     "e5": 1.849,
     "e10": 1.789,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -569,12 +565,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 06:00 Uhr",
     "diesel": 1.989,
     "e5": 1.809,
     "e10": 1.749,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -610,12 +606,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 06:00 Uhr",
     "diesel": 1.899,
     "e5": 1.779,
     "e10": 1.719,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -640,7 +636,7 @@
     "e5": 1.779,
     "e10": 1.719,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -676,12 +672,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 05:30 Uhr",
     "diesel": 1.899,
     "e5": 1.779,
     "e10": 1.719,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -717,12 +713,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 06:00 Uhr",
     "diesel": 2.069,
     "e5": 1.849,
     "e10": 1.789,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -756,14 +752,16 @@
         "end": "22:00:00"
       }
     ],
-    "opening_overrides": [],
+    "opening_overrides": [
+      "31.12.2026, 05:30:00 - 31.12.2026, 18:00:00: geöffnet"
+    ],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 05:30 Uhr",
     "diesel": 2.059,
     "e5": 1.839,
     "e10": 1.779,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -779,7 +777,7 @@
     "lat": 50.586093,
     "lng": 8.472626,
     "distance_km": 12.3,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [
       {
         "text": "Mo-Fr",
@@ -794,12 +792,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 05:00 Uhr",
     "diesel": 2.099,
     "e5": 1.949,
     "e10": 1.889,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -824,7 +822,7 @@
     "e5": 1.839,
     "e10": 1.779,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": true,
     "hvo_source": "Clever Tanken / öffentliche HVO-Seite",
     "hvo_note": "HVO laut Betreiber verfügbar, Preis extern derzeit nicht sicher extrahierbar",
@@ -850,7 +848,7 @@
     "e5": 1.819,
     "e10": 1.769,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -875,7 +873,7 @@
     "e5": 1.829,
     "e10": 1.769,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -891,7 +889,7 @@
     "lat": 50.57468,
     "lng": 8.4911,
     "distance_km": 13.2,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [],
     "opening_overrides": [],
     "whole_day": null,
@@ -900,7 +898,7 @@
     "e5": 1.839,
     "e10": 1.779,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -925,7 +923,7 @@
     "e5": 1.859,
     "e10": 1.799,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -950,7 +948,7 @@
     "e5": 1.839,
     "e10": 1.779,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -966,7 +964,7 @@
     "lat": 50.562366,
     "lng": 8.501325,
     "distance_km": 13.7,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [],
     "opening_overrides": [],
     "whole_day": null,
@@ -975,7 +973,7 @@
     "e5": 1.849,
     "e10": 1.789,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1000,7 +998,7 @@
     "e5": 1.859,
     "e10": 1.799,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1025,7 +1023,7 @@
     "e5": 1.829,
     "e10": 1.769,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1050,7 +1048,7 @@
     "e5": 1.789,
     "e10": 1.729,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1075,7 +1073,7 @@
     "e5": 1.829,
     "e10": 1.769,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1100,7 +1098,7 @@
     "e5": 1.799,
     "e10": 1.739,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1125,7 +1123,7 @@
     "e5": 1.839,
     "e10": 1.779,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1150,7 +1148,7 @@
     "e5": 1.839,
     "e10": 1.779,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1175,7 +1173,7 @@
     "e5": 2.409,
     "e10": 2.349,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1200,7 +1198,7 @@
     "e5": 1.849,
     "e10": 1.789,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1225,7 +1223,7 @@
     "e5": 1.799,
     "e10": 1.739,
     "hvo": null,
-    "last_update": "2026-12-30T21:11:35.960815+00:00",
+    "last_update": "2026-12-31T01:53:03.444483+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
