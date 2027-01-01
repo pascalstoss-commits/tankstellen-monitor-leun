@@ -43,8 +43,8 @@
       },
       {
         "slot": "03:30",
-        "avg_price": 2.074,
-        "samples": 2
+        "avg_price": 2.144,
+        "samples": 3
       },
       {
         "slot": "04:30",
@@ -252,8 +252,8 @@
       },
       {
         "slot": "03:30",
-        "avg_price": 1.844,
-        "samples": 2
+        "avg_price": 1.927,
+        "samples": 3
       },
       {
         "slot": "04:30",
@@ -461,8 +461,8 @@
       },
       {
         "slot": "03:30",
-        "avg_price": 1.79,
-        "samples": 2
+        "avg_price": 1.872,
+        "samples": 3
       },
       {
         "slot": "04:30",
