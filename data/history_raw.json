@@ -19,7 +19,7 @@
     "e5": 2.129,
     "e10": 2.079,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -55,12 +55,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 07:00 Uhr",
     "diesel": 2.319,
     "e5": 2.169,
     "e10": 2.109,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -90,7 +90,6 @@
       }
     ],
     "opening_overrides": [
-      "01.01.2027, 00:00:00 - 02.01.2027, 00:00:00: geschlossen",
       "02.01.2027, 00:00:00 - 03.01.2027, 00:00:00: geschlossen",
       "03.01.2027, 00:00:00 - 04.01.2027, 00:00:00: geschlossen"
     ],
@@ -100,7 +99,7 @@
     "e5": 1.959,
     "e10": 1.899,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -116,7 +115,7 @@
     "lat": 50.517574,
     "lng": 8.3904,
     "distance_km": 6.9,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [
       {
         "text": "Mo-Fr",
@@ -136,12 +135,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 07:00 Uhr",
     "diesel": 2.239,
     "e5": 2.039,
     "e10": 1.979,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -157,7 +156,7 @@
     "lat": 50.54344,
     "lng": 8.4112,
     "distance_km": 7.4,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [
       {
         "text": "Mo-Fr",
@@ -177,12 +176,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 06:00 Uhr",
     "diesel": 2.239,
     "e5": 2.039,
     "e10": 1.979,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -207,7 +206,7 @@
     "e5": 2.039,
     "e10": 1.979,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -232,7 +231,7 @@
     "e5": 2.049,
     "e10": 1.989,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -257,7 +256,7 @@
     "e5": 2.029,
     "e10": 1.969,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -273,7 +272,7 @@
     "lat": 50.602748,
     "lng": 8.381792,
     "distance_km": 7.8,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [
       {
         "text": "Sonntag, Feiertag",
@@ -298,12 +297,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 06:30 Uhr",
     "diesel": 2.239,
     "e5": 2.049,
     "e10": 1.989,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -319,7 +318,7 @@
     "lat": 50.48204,
     "lng": 8.28443,
     "distance_km": 7.8,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [
       {
         "text": "Sonntag, Feiertag",
@@ -344,12 +343,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 06:00 Uhr",
     "diesel": 2.179,
     "e5": 1.999,
     "e10": 1.939,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -365,7 +364,7 @@
     "lat": 50.481546,
     "lng": 8.281717,
     "distance_km": 7.9,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [
       {
         "text": "Mo-Fr",
@@ -385,12 +384,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 06:00 Uhr",
     "diesel": 2.189,
     "e5": 2.009,
     "e10": 1.949,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -411,11 +410,11 @@
     "opening_overrides": [],
     "whole_day": true,
     "open_label": "Heute 24 Stunden geöffnet",
-    "diesel": 2.179,
-    "e5": 1.999,
-    "e10": 1.939,
+    "diesel": 2.219,
+    "e5": 2.049,
+    "e10": 1.989,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -431,7 +430,7 @@
     "lat": 50.607457126601,
     "lng": 8.383106274743,
     "distance_km": 8.2,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [
       {
         "text": "Mo-Fr",
@@ -446,12 +445,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 07:00 Uhr",
     "diesel": 2.239,
     "e5": 2.049,
     "e10": 1.989,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -476,7 +475,7 @@
     "e5": 2.619,
     "e10": 2.559,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -501,7 +500,7 @@
     "e5": 1.899,
     "e10": null,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -526,7 +525,7 @@
     "e5": 1.909,
     "e10": 1.849,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -562,12 +561,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 07:00 Uhr",
     "diesel": 2.179,
     "e5": 2.019,
     "e10": 1.959,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -603,12 +602,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 07:00 Uhr",
     "diesel": 2.319,
     "e5": 2.169,
     "e10": 2.109,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -633,7 +632,7 @@
     "e5": 2.029,
     "e10": 1.969,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -669,12 +668,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 06:00 Uhr",
     "diesel": 2.289,
     "e5": 2.119,
     "e10": 2.059,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -690,7 +689,7 @@
     "lat": 50.564722,
     "lng": 8.477448,
     "distance_km": 12.1,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [
       {
         "text": "Mo-Fr",
@@ -710,12 +709,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 07:00 Uhr",
     "diesel": 2.239,
     "e5": 2.049,
     "e10": 1.989,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -731,7 +730,7 @@
     "lat": 50.54996,
     "lng": 8.48133,
     "distance_km": 12.3,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [
       {
         "text": "Sonntag, Feiertag",
@@ -749,16 +748,14 @@
         "end": "22:00:00"
       }
     ],
-    "opening_overrides": [
-      "01.01.2027, 09:00:00 - 01.01.2027, 22:00:00: geöffnet"
-    ],
+    "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 07:00 Uhr",
     "diesel": 2.229,
     "e5": 2.029,
     "e10": 1.969,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -774,7 +771,7 @@
     "lat": 50.586093,
     "lng": 8.472626,
     "distance_km": 12.3,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [
       {
         "text": "Mo-Fr",
@@ -789,12 +786,12 @@
     ],
     "opening_overrides": [],
     "whole_day": false,
-    "open_label": "Aktuell geschlossen",
+    "open_label": "Öffnet heute um 06:00 Uhr",
     "diesel": 2.239,
     "e5": 2.039,
     "e10": 1.979,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -819,7 +816,7 @@
     "e5": 2.029,
     "e10": 1.969,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": true,
     "hvo_source": "Clever Tanken / öffentliche HVO-Seite",
     "hvo_note": "HVO laut Betreiber verfügbar, Preis extern derzeit nicht sicher extrahierbar",
@@ -845,7 +842,7 @@
     "e5": 2.029,
     "e10": 1.979,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -870,7 +867,7 @@
     "e5": 2.029,
     "e10": 1.969,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -886,7 +883,7 @@
     "lat": 50.57468,
     "lng": 8.4911,
     "distance_km": 13.2,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [],
     "opening_overrides": [],
     "whole_day": null,
@@ -895,7 +892,7 @@
     "e5": 2.029,
     "e10": 1.969,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -911,7 +908,7 @@
     "lat": 50.553513,
     "lng": 8.498047,
     "distance_km": 13.4,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [],
     "opening_overrides": [],
     "whole_day": null,
@@ -920,7 +917,7 @@
     "e5": 2.169,
     "e10": 2.109,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -945,7 +942,7 @@
     "e5": 2.029,
     "e10": 1.969,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -961,7 +958,7 @@
     "lat": 50.562366,
     "lng": 8.501325,
     "distance_km": 13.7,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [],
     "opening_overrides": [],
     "whole_day": null,
@@ -970,7 +967,7 @@
     "e5": 2.049,
     "e10": 1.989,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -995,7 +992,7 @@
     "e5": 2.169,
     "e10": 2.109,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1011,7 +1008,7 @@
     "lat": 50.4341,
     "lng": 8.374491,
     "distance_km": 13.8,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [],
     "opening_overrides": [],
     "whole_day": null,
@@ -1020,7 +1017,7 @@
     "e5": 2.009,
     "e10": 1.949,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1036,7 +1033,7 @@
     "lat": 50.675335,
     "lng": 8.306522,
     "distance_km": 13.8,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [],
     "opening_overrides": [],
     "whole_day": null,
@@ -1045,7 +1042,7 @@
     "e5": 2.149,
     "e10": 2.089,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1070,7 +1067,7 @@
     "e5": 2.039,
     "e10": 1.979,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1095,7 +1092,7 @@
     "e5": 2.169,
     "e10": 2.109,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1120,7 +1117,7 @@
     "e5": 2.159,
     "e10": 2.099,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1145,7 +1142,7 @@
     "e5": 2.159,
     "e10": 2.099,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1170,7 +1167,7 @@
     "e5": 2.659,
     "e10": 2.599,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1186,7 +1183,7 @@
     "lat": 50.545509,
     "lng": 8.530058,
     "distance_km": 15.7,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [],
     "opening_overrides": [],
     "whole_day": null,
@@ -1195,7 +1192,7 @@
     "e5": 2.049,
     "e10": 1.989,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
@@ -1211,7 +1208,7 @@
     "lat": 50.693523,
     "lng": 8.302755,
     "distance_km": 15.9,
-    "is_open": true,
+    "is_open": false,
     "opening_times": [],
     "opening_overrides": [],
     "whole_day": null,
@@ -1220,7 +1217,7 @@
     "e5": 2.169,
     "e10": 2.109,
     "hvo": null,
-    "last_update": "2027-01-01T20:20:46.954326+00:00",
+    "last_update": "2027-01-02T01:30:02.829932+00:00",
     "hvo_available": false,
     "hvo_source": null,
     "hvo_note": null
