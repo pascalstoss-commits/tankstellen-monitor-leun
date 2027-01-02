@@ -1,39 +1,58 @@
 [
   {
-    "station_id": "3f8b6120-ea6c-4694-8255-b1172febf57a",
-    "station_name": "Aral Tankstelle",
-    "brand": "ARAL",
-    "distance_km": 11.1,
-    "current": {
-      "diesel": 2.319,
-      "e5": 2.169,
-      "e10": 2.109,
-      "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
-    },
-    "change": {
-      "diesel": 0.42,
-      "e5": 0.39,
-      "e10": 0.39,
-      "hvo": null
-    }
-  },
-  {
     "station_id": "b5b6e385-c0ee-4279-86b8-8132ad7754e6",
     "station_name": "TotalEnergies Mengerskirchen",
     "brand": "TotalEnergies",
     "distance_km": 11.8,
     "current": {
-      "diesel": 2.289,
+      "diesel": 2.379,
       "e5": 2.119,
       "e10": 2.059,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
+    },
+    "change": {
+      "diesel": 0.48,
+      "e5": 0.34,
+      "e10": 0.34,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "3f8b6120-ea6c-4694-8255-b1172febf57a",
+    "station_name": "Aral Tankstelle",
+    "brand": "ARAL",
+    "distance_km": 11.1,
+    "current": {
+      "diesel": 2.289,
+      "e5": 2.139,
+      "e10": 2.079,
+      "hvo": null,
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.39,
-      "e5": 0.34,
-      "e10": 0.34,
+      "e5": 0.36,
+      "e10": 0.36,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "d9d63b96-111f-4218-998a-aa318caa100d",
+    "station_name": "TotalEnergies Weilmuenster",
+    "brand": "TotalEnergies",
+    "distance_km": 13.8,
+    "current": {
+      "diesel": 2.379,
+      "e5": 2.119,
+      "e10": 2.059,
+      "hvo": null,
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
+    },
+    "change": {
+      "diesel": 0.36,
+      "e5": 0.29,
+      "e10": 0.29,
       "hvo": null
     }
   },
@@ -43,16 +62,16 @@
     "brand": "ARAL",
     "distance_km": 14.2,
     "current": {
-      "diesel": 2.319,
-      "e5": 2.169,
-      "e10": 2.109,
+      "diesel": 2.289,
+      "e5": 2.139,
+      "e10": 2.079,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
-      "diesel": 0.32,
-      "e5": 0.37,
-      "e10": 0.37,
+      "diesel": 0.29,
+      "e5": 0.34,
+      "e10": 0.34,
       "hvo": null
     }
   },
@@ -62,16 +81,16 @@
     "brand": "ARAL",
     "distance_km": 15.9,
     "current": {
-      "diesel": 2.319,
-      "e5": 2.169,
-      "e10": 2.109,
+      "diesel": 2.289,
+      "e5": 2.139,
+      "e10": 2.079,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
-      "diesel": 0.33,
-      "e5": 0.37,
-      "e10": 0.37,
+      "diesel": 0.3,
+      "e5": 0.34,
+      "e10": 0.34,
       "hvo": null
     }
   },
@@ -81,16 +100,16 @@
     "brand": "BELL Oil",
     "distance_km": 13.8,
     "current": {
-      "diesel": 2.309,
-      "e5": 2.149,
-      "e10": 2.089,
+      "diesel": 2.279,
+      "e5": 2.119,
+      "e10": 2.059,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
-      "diesel": 0.32,
-      "e5": 0.36,
-      "e10": 0.36,
+      "diesel": 0.29,
+      "e5": 0.33,
+      "e10": 0.33,
       "hvo": null
     }
   },
@@ -100,16 +119,73 @@
     "brand": "ARAL",
     "distance_km": 3.6,
     "current": {
-      "diesel": 2.319,
-      "e5": 2.169,
-      "e10": 2.109,
+      "diesel": 2.289,
+      "e5": 2.139,
+      "e10": 2.079,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
-      "diesel": 0.25,
-      "e5": 0.34,
-      "e10": 0.34,
+      "diesel": 0.22,
+      "e5": 0.31,
+      "e10": 0.31,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "24616205-2853-41c4-967f-b8b2fbd27241",
+    "station_name": "ENI",
+    "brand": "AGIP ENI",
+    "distance_km": 6.9,
+    "current": {
+      "diesel": 2.289,
+      "e5": 2.139,
+      "e10": 2.079,
+      "hvo": null,
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
+    },
+    "change": {
+      "diesel": 0.22,
+      "e5": 0.31,
+      "e10": 0.31,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "edd6503a-e7fa-411b-9d96-10dafcd24c2a",
+    "station_name": "TotalEnergies  Tankstelle Solms",
+    "brand": "TotalEnergies",
+    "distance_km": 7.4,
+    "current": {
+      "diesel": 2.379,
+      "e5": 2.119,
+      "e10": 2.059,
+      "hvo": null,
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
+    },
+    "change": {
+      "diesel": 0.31,
+      "e5": 0.29,
+      "e10": 0.29,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "175ab015-139e-4515-9978-ea4e3679cf7a",
+    "station_name": "Access Tankstelle Wetzlar",
+    "brand": "Access",
+    "distance_km": 13.7,
+    "current": {
+      "diesel": 2.379,
+      "e5": 2.119,
+      "e10": 2.059,
+      "hvo": null,
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
+    },
+    "change": {
+      "diesel": 0.31,
+      "e5": 0.28,
+      "e10": 0.28,
       "hvo": null
     }
   },
@@ -119,16 +195,16 @@
     "brand": "ARAL",
     "distance_km": 15.1,
     "current": {
-      "diesel": 2.319,
-      "e5": 2.159,
-      "e10": 2.099,
+      "diesel": 2.289,
+      "e5": 2.129,
+      "e10": 2.069,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
-      "diesel": 0.29,
-      "e5": 0.32,
-      "e10": 0.32,
+      "diesel": 0.26,
+      "e5": 0.29,
+      "e10": 0.29,
       "hvo": null
     }
   },
@@ -138,54 +214,16 @@
     "brand": "ARAL",
     "distance_km": 15.2,
     "current": {
-      "diesel": 2.319,
-      "e5": 2.159,
-      "e10": 2.099,
+      "diesel": 2.289,
+      "e5": 2.129,
+      "e10": 2.069,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
-      "diesel": 0.29,
-      "e5": 0.32,
-      "e10": 0.32,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "25c8c38d-c34f-4f8b-953d-0f200c28c27c",
-    "station_name": "Aral Tankstelle",
-    "brand": "ARAL",
-    "distance_km": 13.4,
-    "current": {
-      "diesel": 2.319,
-      "e5": 2.169,
-      "e10": 2.109,
-      "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
-    },
-    "change": {
-      "diesel": 0.23,
-      "e5": 0.31,
-      "e10": 0.31,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "52a8039f-60c5-49be-9ddd-91f54298c22c",
-    "station_name": "Aral Tankstelle",
-    "brand": "ARAL",
-    "distance_km": 13.8,
-    "current": {
-      "diesel": 2.319,
-      "e5": 2.169,
-      "e10": 2.109,
-      "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
-    },
-    "change": {
-      "diesel": 0.23,
-      "e5": 0.31,
-      "e10": 0.31,
+      "diesel": 0.26,
+      "e5": 0.29,
+      "e10": 0.29,
       "hvo": null
     }
   },
@@ -195,35 +233,54 @@
     "brand": "AVIA XPress",
     "distance_km": 3.5,
     "current": {
-      "diesel": 2.289,
-      "e5": 2.129,
-      "e10": 2.079,
+      "diesel": 2.259,
+      "e5": 2.109,
+      "e10": 2.059,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
-      "diesel": 0.22,
-      "e5": 0.3,
-      "e10": 0.3,
+      "diesel": 0.19,
+      "e5": 0.28,
+      "e10": 0.28,
       "hvo": null
     }
   },
   {
-    "station_id": "8b04490b-08f6-417f-bc36-393cf25eebf6",
-    "station_name": "Metz GmbH",
-    "brand": "Metz GmbH",
-    "distance_km": 11.6,
+    "station_id": "25c8c38d-c34f-4f8b-953d-0f200c28c27c",
+    "station_name": "Aral Tankstelle",
+    "brand": "ARAL",
+    "distance_km": 13.4,
     "current": {
-      "diesel": 2.189,
-      "e5": 2.029,
-      "e10": 1.969,
+      "diesel": 2.289,
+      "e5": 2.139,
+      "e10": 2.079,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
-      "diesel": 0.21,
-      "e5": 0.25,
-      "e10": 0.25,
+      "diesel": 0.2,
+      "e5": 0.28,
+      "e10": 0.28,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "52a8039f-60c5-49be-9ddd-91f54298c22c",
+    "station_name": "Aral Tankstelle",
+    "brand": "ARAL",
+    "distance_km": 13.8,
+    "current": {
+      "diesel": 2.289,
+      "e5": 2.139,
+      "e10": 2.079,
+      "hvo": null,
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
+    },
+    "change": {
+      "diesel": 0.2,
+      "e5": 0.28,
+      "e10": 0.28,
       "hvo": null
     }
   },
@@ -237,7 +294,7 @@
       "e5": 2.659,
       "e10": 2.599,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.25,
@@ -247,19 +304,19 @@
     }
   },
   {
-    "station_id": "2c47e122-1308-4489-a219-a8dff0fcd59a",
-    "station_name": "Tankstelle",
-    "brand": "Tankstelle",
-    "distance_km": 8.0,
+    "station_id": "8b04490b-08f6-417f-bc36-393cf25eebf6",
+    "station_name": "Metz GmbH",
+    "brand": "Metz GmbH",
+    "distance_km": 11.6,
     "current": {
-      "diesel": 2.219,
-      "e5": 2.049,
-      "e10": 1.989,
+      "diesel": 2.169,
+      "e5": 2.009,
+      "e10": 1.949,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
-      "diesel": 0.21,
+      "diesel": 0.19,
       "e5": 0.23,
       "e10": 0.23,
       "hvo": null
@@ -275,31 +332,12 @@
       "e5": 2.049,
       "e10": 1.989,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.2,
       "e5": 0.22,
       "e10": 0.22,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "24616205-2853-41c4-967f-b8b2fbd27241",
-    "station_name": "ENI",
-    "brand": "AGIP ENI",
-    "distance_km": 6.9,
-    "current": {
-      "diesel": 2.239,
-      "e5": 2.039,
-      "e10": 1.979,
-      "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
-    },
-    "change": {
-      "diesel": 0.17,
-      "e5": 0.21,
-      "e10": 0.21,
       "hvo": null
     }
   },
@@ -313,26 +351,7 @@
       "e5": 2.039,
       "e10": 1.979,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
-    },
-    "change": {
-      "diesel": 0.17,
-      "e5": 0.21,
-      "e10": 0.21,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "edd6503a-e7fa-411b-9d96-10dafcd24c2a",
-    "station_name": "TotalEnergies  Tankstelle Solms",
-    "brand": "TotalEnergies",
-    "distance_km": 7.4,
-    "current": {
-      "diesel": 2.239,
-      "e5": 2.039,
-      "e10": 1.979,
-      "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.17,
@@ -351,7 +370,7 @@
       "e5": 2.029,
       "e10": 1.969,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.17,
@@ -370,7 +389,7 @@
       "e5": 2.619,
       "e10": 2.559,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.21,
@@ -389,7 +408,7 @@
       "e5": 2.019,
       "e10": 1.959,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.19,
@@ -408,7 +427,7 @@
       "e5": 2.029,
       "e10": 1.979,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.17,
@@ -427,12 +446,31 @@
       "e5": 2.039,
       "e10": 1.979,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.19,
       "e5": 0.21,
       "e10": 0.21,
+      "hvo": null
+    }
+  },
+  {
+    "station_id": "d92bf8aa-66ac-4bf9-a49f-ccf1376e160d",
+    "station_name": "Auto Bergner UG & Co. KG",
+    "brand": "ED",
+    "distance_km": 4.8,
+    "current": {
+      "diesel": 2.179,
+      "e5": 1.959,
+      "e10": 1.899,
+      "hvo": null,
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
+    },
+    "change": {
+      "diesel": 0.2,
+      "e5": 0.14,
+      "e10": 0.14,
       "hvo": null
     }
   },
@@ -446,7 +484,7 @@
       "e5": 2.049,
       "e10": 1.989,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.17,
@@ -465,7 +503,7 @@
       "e5": 2.029,
       "e10": 1.969,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.17,
@@ -484,7 +522,7 @@
       "e5": 2.049,
       "e10": 1.989,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.17,
@@ -503,7 +541,7 @@
       "e5": 2.049,
       "e10": 1.989,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.17,
@@ -522,7 +560,7 @@
       "e5": 2.029,
       "e10": 1.969,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.17,
@@ -541,7 +579,7 @@
       "e5": 2.029,
       "e10": 1.969,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.17,
@@ -560,50 +598,12 @@
       "e5": 2.029,
       "e10": 1.969,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.16,
       "e5": 0.19,
       "e10": 0.19,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "175ab015-139e-4515-9978-ea4e3679cf7a",
-    "station_name": "Access Tankstelle Wetzlar",
-    "brand": "Access",
-    "distance_km": 13.7,
-    "current": {
-      "diesel": 2.229,
-      "e5": 2.029,
-      "e10": 1.969,
-      "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
-    },
-    "change": {
-      "diesel": 0.16,
-      "e5": 0.19,
-      "e10": 0.19,
-      "hvo": null
-    }
-  },
-  {
-    "station_id": "d92bf8aa-66ac-4bf9-a49f-ccf1376e160d",
-    "station_name": "Auto Bergner UG & Co. KG",
-    "brand": "ED",
-    "distance_km": 4.8,
-    "current": {
-      "diesel": 2.159,
-      "e5": 1.959,
-      "e10": 1.899,
-      "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
-    },
-    "change": {
-      "diesel": 0.18,
-      "e5": 0.14,
-      "e10": 0.14,
       "hvo": null
     }
   },
@@ -617,7 +617,7 @@
       "e5": 1.999,
       "e10": 1.939,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.17,
@@ -636,7 +636,7 @@
       "e5": 2.009,
       "e10": 1.949,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.17,
@@ -646,16 +646,16 @@
     }
   },
   {
-    "station_id": "d9d63b96-111f-4218-998a-aa318caa100d",
-    "station_name": "TotalEnergies Weilmuenster",
-    "brand": "TotalEnergies",
-    "distance_km": 13.8,
+    "station_id": "2c47e122-1308-4489-a219-a8dff0fcd59a",
+    "station_name": "Tankstelle",
+    "brand": "Tankstelle",
+    "distance_km": 8.0,
     "current": {
-      "diesel": 2.189,
-      "e5": 2.009,
-      "e10": 1.949,
+      "diesel": 2.179,
+      "e5": 1.999,
+      "e10": 1.939,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.17,
@@ -674,7 +674,7 @@
       "e5": 2.049,
       "e10": 1.989,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.16,
@@ -693,7 +693,7 @@
       "e5": 2.049,
       "e10": 1.989,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.16,
@@ -712,7 +712,7 @@
       "e5": 2.039,
       "e10": 1.979,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.14,
@@ -731,7 +731,7 @@
       "e5": 1.899,
       "e10": null,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.13,
@@ -750,7 +750,7 @@
       "e5": 1.909,
       "e10": 1.849,
       "hvo": null,
-      "timestamp": "2027-01-02T01:30:02.829932+00:00"
+      "timestamp": "2027-01-02T08:19:51.003070+00:00"
     },
     "change": {
       "diesel": 0.13,
